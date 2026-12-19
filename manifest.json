@@ -1,0 +1,9 @@
+{
+  "id": "typing-buddy",
+  "name": "Typing Buddy",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Shows one gif while you type, another while you pause, plus a word count.",
+  "author": "Me",
+  "isDesktopOnly": false
+}

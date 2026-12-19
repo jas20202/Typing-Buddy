@@ -1,0 +1,29 @@
+.typing-buddy {
+  position: fixed;
+  right: 16px;
+  bottom: 40px;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  pointer-events: none; /* never blocks clicks on your note */
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.typing-buddy-gif {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.typing-buddy-line {
+  white-space: nowrap;
+}
