@@ -18,8 +18,8 @@
 }
 
 .typing-buddy-gif {
-  width: 200px;
-  height: 200px;
+  width: var(--typing-buddy-size, 96px);
+  height: var(--typing-buddy-size, 96px);
   object-fit: contain;
   border-radius: 6px;
 }
